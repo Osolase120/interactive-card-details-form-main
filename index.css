@@ -1,0 +1,401 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    font-family: "Space Grotesk", sans-serif;
+    font-size: 18px;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+section:first-child {
+    background-image: url(./images/bg-main-mobile.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.bg-card-back {
+    position: relative;
+    top: 60px;
+    left: 80px;
+    height: 190px;
+}
+
+.bg-card-back-zero {
+    position: absolute;
+    top: 145px;
+    right: 112px;
+    color: hsl(0, 0%, 100%);
+    font-size: 13px;
+}
+
+.bg-card-front {
+    position: relative;
+    bottom: 27px;
+    left: 25px;
+    height: 190px;
+}
+
+.card-logo {
+    position: absolute;
+    left: 50px;
+    height: 32px;
+    z-index: 1;
+}
+
+.bg-card-front-zero {
+    position: absolute;
+    top: 270px;
+    left: 50px;
+    font-size: 23px;
+    color: hsl(0, 0%, 100%);
+    letter-spacing: 2px;
+}
+
+.Jane {
+    position: absolute;
+    top: 316px;
+    left: 50px;
+    color: hsl(0, 0%, 100%);
+    text-transform: uppercase;
+}
+
+.zero {
+    position: absolute;
+    top: 316px;
+    right: 150px;
+    color: hsl(0, 0%, 100%);
+}
+
+form {
+    position: relative;
+    padding: 20px 40px;
+}
+
+.form-control {
+    position: relative;
+    margin-bottom: 10px;
+    padding-bottom: 20px;
+}
+
+.form-control label {
+    display: inline-flex;
+    margin-bottom: 5px;
+    color: hsl(278, 68%, 11%);
+    text-transform: uppercase;
+}
+
+.form-control input {
+    height: 45px;
+    padding: 0 20px;
+    outline: 0;
+    border: 1px solid hsl(279, 6%, 55%);
+    border-radius: 5px;
+}
+
+.card {
+    display: block;
+    width: 370px;
+}
+
+.date-layout {
+    display: flex;
+    width: 370px;
+    gap: 10px;
+}
+
+.MM {
+    display: block;
+    width: 75px;
+}
+
+.MMM {
+    position: relative;
+    bottom:  45px;
+    left: 85px;
+    width: 75px;
+}
+
+.note {
+    display: block;
+    width: 198px;
+}
+
+::placeholder {
+    color: hsl(279, 6%, 55%);
+    font-size: 20px;
+}
+
+.form-control input:focus {
+    border-color: hsl(249, 99%, 64%)  hsl(278, 94%, 30%);
+}
+
+.form-control small {
+    position: absolute;
+    bottom: 0;
+    visibility: hidden;
+}
+
+.date-layout small {
+    display: block;
+    position: absolute;
+    bottom: 40px;
+}
+
+
+.form-control.success input {
+    border-color: hsl(279, 6%, 55%);
+}
+
+.form-control.error input {
+    border-color: hsl(0, 100%, 66%);
+}
+
+.form-control.error small {
+    visibility: visible;
+    color: hsl(0, 100%, 66%);
+}
+
+button {
+    position: relative;
+    bottom: 40px;
+    height: 50px;
+    width: 370px;
+    border: 1px solid hsl(278, 68%, 11%);
+    border-radius: 8px;
+    background-color: hsl(278, 68%, 11%);
+    color: hsl(0, 0%, 100%);
+    font-size: 20px;
+}
+
+@media screen and (max-width: 375px) {
+
+    section:first-child {
+    background-image: url(./images/bg-main-mobile.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.bg-card-back {
+    position: relative;
+    top: 40px;
+    left: 65px;
+    height: 160px;
+}
+
+.bg-card-back-zero {
+    position: absolute;
+    top: 112px;
+    right: 50px;
+    color: hsl(0, 0%, 100%);
+    font-size: 12px;
+}
+
+.bg-card-front {
+    position: relative;
+    bottom: 34px;
+    left: 20px;
+    height: 160px;
+}
+
+.card-logo {
+    position: absolute;
+    top: 150px;
+    left: 40px;
+    height: 30px;
+    z-index: 1;
+}
+
+.bg-card-front-zero {
+    position: absolute;
+    top: 210px;
+    left: 40px;
+    font-size: 18px;
+    color: hsl(0, 0%, 100%);
+    letter-spacing: 2px;
+}
+
+.Jane {
+    position: absolute;
+    top: 250px;
+    left: 40px;
+    color: hsl(0, 0%, 100%);
+    text-transform: uppercase;
+}
+
+.zero {
+    position: absolute;
+    top: 250px;
+    right: 80px;
+    color: hsl(0, 0%, 100%);
+}
+
+form {
+    position: relative;
+    padding: 20px 20px;
+}
+
+.card {
+    display: block;
+    width: 330px;
+}
+
+.date-layout {
+    display: flex;
+    width: 350px;
+}
+
+.MM {
+    display: block;
+    width: 75px;
+}
+
+.MMM {
+    position: relative;
+    bottom:  45px;
+    left: 85px;
+    width: 75px;
+}
+
+.note {
+    display: block;
+    width: 158px;
+}
+
+button {
+    height: 50px;
+    width: 330px;
+    border: 1px solid hsl(278, 68%, 11%);
+    border-radius: 8px;
+    background-color: hsl(278, 68%, 11%);
+    color: hsl(0, 0%, 100%);
+    font-size: 20px;
+}
+
+}
+
+@media screen and (min-width: 1440px) {
+    
+  main {
+    display: flex;
+    flex-direction: row;
+  }
+
+  section:first-child {
+    background-image: url(./images/bg-main-desktop.png);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: 0 50px;
+    height: 750px;
+    
+  }
+
+.bg-card-front {
+    position: relative;
+    bottom: 20px;
+    left: 100px;
+    height: 200px;
+}
+
+.card-logo {
+    position: absolute;
+    left: 120px;
+    height: 35px;
+    z-index: 1;
+}
+
+.bg-card-front-zero {
+    position: absolute;
+    top: 270px;
+    left: 120px;
+    font-size: 23px;
+    color: hsl(0, 0%, 100%);
+    letter-spacing: 2px;
+}
+
+.Jane {
+    position: absolute;
+    top: 330px;
+    left: 120px;
+    color: hsl(0, 0%, 100%);
+    text-transform: uppercase;
+}
+
+.zero {
+    position: absolute;
+    top: 330px;
+    left: 380px;
+    color: hsl(0, 0%, 100%);
+}
+
+.bg-card-back {
+    position: relative;
+    top: 430px;
+    left: 200px;
+    height: 200px;
+}
+
+.bg-card-back-zero {
+    position: absolute;
+    top: 520px;
+    left: 490px;
+    color: hsl(0, 0%, 100%);
+    font-size: 13px;
+}
+
+section:nth-child(2) {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-left: 350px;
+    
+}
+
+.card {
+    display: block;
+    width: 400px;
+}
+
+.date-layout {
+    display: flex;
+    width: 400px;
+    gap: 20px;
+}
+
+.MM {
+    display: block;
+    width: 80px;
+}
+
+.MMM {
+    position: relative;
+    bottom:  45px;
+    left: 85px;
+    width: 80px;
+}
+
+.note {
+    display: block;
+    width: 217px;
+}
+
+button {
+    height: 50px;
+    width: 400px;
+    border: 1px solid hsl(278, 68%, 11%);
+    border-radius: 8px;
+    background-color: hsl(278, 68%, 11%);
+    color: hsl(0, 0%, 100%);
+    font-size: 20px;
+}
+
+}
